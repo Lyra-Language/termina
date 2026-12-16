@@ -21,7 +21,8 @@ the ▾ in the card's left margin — its ▸ unfolds it — or use the Block me
 <p align="center">
   <img src="docs/blocks.png" alt="Commands and their output as blocks, a failed one marked in red, the command line boxed at the foot" width="720"><br>
   <img src="docs/completion.png" alt="Tab completion in a menu above the command line, with syntax colors" width="720"><br>
-  <img src="docs/tabs.png" alt="Three tabs open, each in its own directory" width="720">
+  <img src="docs/tabs.png" alt="Three tabs open, each in its own directory" width="720"><br>
+  <img src="docs/settings.png" alt="The Settings tab: font, size, spacing, theme and every color" width="720">
 </p>
 
 ```bash
