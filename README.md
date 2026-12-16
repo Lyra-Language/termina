@@ -18,6 +18,12 @@ the output of the block under the pointer, a press under the terminal's
 chord selects the block whole, and a finished block's output folds back to a line count (click
 the ▾ in the card's left margin — its ▸ unfolds it — or use the Block menu) (`CLAUDE.md` § Plan).
 
+<p align="center">
+  <img src="docs/blocks.png" alt="Commands and their output as blocks, a failed one marked in red, the command line boxed at the foot" width="720"><br>
+  <img src="docs/completion.png" alt="Tab completion in a menu above the command line, with syntax colors" width="720"><br>
+  <img src="docs/tabs.png" alt="Three tabs open, each in its own directory" width="720">
+</p>
+
 ```bash
 ../lyra/build.sh     # the compiler, with std/, bindings/ and ui/ beside it (SDL3, SDL3_image,
                      #   FreeType and HarfBuzz needed)
